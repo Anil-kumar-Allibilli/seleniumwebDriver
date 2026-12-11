@@ -3,15 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="day45Parameterization.XmlParemTest">
+      <class name="day46TestNGListeners.TestNGListeners">
         <methods>
-          <include name="testClosure"/>
-          <include name="testTittle"/>
-          <include name="testLogo"/>
-          <include name="testURL"/>
+          <include name="testgetHomePageTitle"/>
+          <include name="testAppURL"/>
           <include name="setUp"/>
+          <include name="tearDown"/>
         </methods>
-      </class> <!-- day45Parameterization.XmlParemTest -->
+      </class> <!-- day46TestNGListeners.TestNGListeners -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
