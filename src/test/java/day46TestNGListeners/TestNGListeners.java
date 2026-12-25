@@ -8,8 +8,11 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.Assert;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
+
+@Listeners(day46TestNGListeners.MyListenerClass.class)
 public class TestNGListeners 
 {
 	//when we want to perform any action after the test execution is completed pass/fail/skip then that action is called post actions, to perform this post actions we are using a concept called Listeners in TestNG, Listener class(it contains method which should implements by ItestListner interface)
@@ -17,6 +20,8 @@ public class TestNGListeners
 	// 1) Create Test class
 	// 2) Create Listener class (it should be implemented from ItestListener interface)
 	// 3) create XML file and include both test case and listeners class
+	
+	//for in XML we will have only 1 listener for multiple classes because post actions should be same for test case methods
 	WebDriver driver;
 	
 	@BeforeClass

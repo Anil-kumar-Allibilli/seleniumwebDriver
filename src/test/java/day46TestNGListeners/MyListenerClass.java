@@ -6,7 +6,7 @@ import org.testng.ITestResult;
 
 public class MyListenerClass implements ITestListener
 {
-
+	//listener class purpose is to generate Report
 	//listener class can be implemented in 2 ways 
 	/*1) class myListener implements ITestListener
 	{

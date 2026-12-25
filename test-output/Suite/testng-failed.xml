@@ -1,18 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
-  <test thread-count="5" name="Firefixtest(failed)">
-    <parameter name="browser" value="firefox"/>
+  <listeners>
+    <listener class-name="day46TestNGListeners.MyListenerClass"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="day45Parameterization.XmlParemTest">
+      <class name="day46TestNGListeners.TestNGListeners">
         <methods>
-          <include name="testClosure"/>
-          <include name="testTittle"/>
+          <include name="testgetHomePageTitle"/>
           <include name="testLogo"/>
-          <include name="testURL"/>
+          <include name="testAppURL"/>
           <include name="setUp"/>
+          <include name="tearDown"/>
         </methods>
-      </class> <!-- day45Parameterization.XmlParemTest -->
+      </class> <!-- day46TestNGListeners.TestNGListeners -->
     </classes>
-  </test> <!-- Firefixtest(failed) -->
+  </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
